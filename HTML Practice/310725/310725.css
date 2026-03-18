@@ -1,0 +1,15 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    color: rgb(46, 110, 158);
+    background-color:pink;
+    max-width: 500px;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+p,ul{
+    color: gray;
+}
